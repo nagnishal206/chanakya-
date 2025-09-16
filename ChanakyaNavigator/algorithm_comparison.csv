@@ -1,0 +1,13 @@
+Query,Algorithm,Path Found,Path,Path Length (nodes),Distance (m),Walking Time (min),Nodes Explored,Exploration Order
+Query 1: Entry gate → Faculty block,BFS,Yes,Entry gate → check post 1 → Check post 2 → Acad 1 → Faculty block,5,561.3,6.7,5,Entry gate → check post 1 → Check post 2 → Acad 1 → Faculty block
+Query 1: Entry gate → Faculty block,DFS,Yes,Entry gate → check post 1 → Check post 2 → Acad 1 → Faculty block,5,561.3,6.7,5,Entry gate → check post 1 → Check post 2 → Acad 1 → Faculty block
+Query 1: Entry gate → Faculty block,UCS,Yes,Entry gate → check post 1 → Check post 2 → Acad 1 → Faculty block,5,561.3,6.7,8,Entry gate → check post 1 → Check post 2 → flag post → Acad 1 → Exit gate → Acad 2 → Faculty block
+Query 1: Entry gate → Faculty block,A*,Yes,Entry gate → check post 1 → Check post 2 → Acad 1 → Faculty block,5,561.3,6.7,5,Entry gate → check post 1 → Check post 2 → Acad 1 → Faculty block
+Query 2: hostel → Food Court 2,BFS,Yes,hostel → Faculty block → Food Court 2,3,323.3,3.8,3,hostel → Faculty block → Food Court 2
+Query 2: hostel → Food Court 2,DFS,Yes,hostel → Faculty block → Acad 1 → Acad 2 → bridge → food court 1 → Food Court 2,7,910.6,10.8,12,hostel → Faculty block → Acad 1 → Check post 2 → check post 1 → Entry gate → flag post → Exit gate → Acad 2 → bridge → food court 1 → Food Court 2
+Query 2: hostel → Food Court 2,UCS,Yes,hostel → food court 1 → Food Court 2,3,243.8,2.9,4,hostel → food court 1 → Faculty block → Food Court 2
+Query 2: hostel → Food Court 2,A*,Yes,hostel → food court 1 → Food Court 2,3,243.8,2.9,3,hostel → food court 1 → Food Court 2
+Query 3: cricket ground → Acad 1,BFS,No,N/A,0,0.0,0.0,0,N/A
+Query 3: cricket ground → Acad 1,DFS,No,N/A,0,0.0,0.0,0,N/A
+Query 3: cricket ground → Acad 1,UCS,No,N/A,0,0.0,0.0,0,N/A
+Query 3: cricket ground → Acad 1,A*,No,N/A,0,0.0,0.0,0,N/A

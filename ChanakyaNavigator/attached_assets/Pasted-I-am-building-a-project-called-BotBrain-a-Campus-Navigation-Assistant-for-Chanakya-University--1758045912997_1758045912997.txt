@@ -1,0 +1,66 @@
+I am building a project called "BotBrain" — a Campus Navigation Assistant for Chanakya University. 
+Please create a Python project with the following files and features:
+
+1. In `campus_graph.py`, load campus data from a KML file (Chanakya University map exported from Google My Maps). 
+   - Parse landmarks (nodes) and paths (edges) using libraries such as `fastkml` or `simplekml`.
+   - Extract latitude/longitude of each landmark.
+   - Compute distances between connected nodes in meters using the Haversine formula.
+   - Store the graph as an adjacency list (dictionary of dictionaries).
+
+   If no KML file is provided, fall back to a default hardcoded graph with the following 16 nodes:
+   - Entry Gate
+   - Exit Gate
+   - Check Post 1
+   - Check Post 2
+   - Flag Post
+   - Acad 1
+   - Acad 2
+   - Faculty Block
+   - Bridge
+   - Food Court 1
+   - Food Court 2
+   - Hostel
+   - Cricket Ground
+   - Volleyball Court
+   - Tennis Court
+   - Football Ground
+
+   Connect them with approximate distances (100–400m) so all nodes are reachable.
+
+2. In `search_algorithms.py` implement:
+   - Breadth-First Search (BFS)
+   - Depth-First Search (DFS)
+   - Uniform Cost Search (UCS)
+   - A* Search (Euclidean heuristic using lat/long if available)
+   Each algorithm must return: 
+   - Path 
+   - Total distance 
+   - Estimated walking time (assume 1.4 m/s walking speed)
+   - Order of nodes explored
+
+3. In `botbrain.py`, create a CLI where the user enters:
+   - Source location
+   - Destination location
+   - Algorithm choice
+   Then display path, distance, walking time, and nodes explored.
+
+4. In `visualizer.py`, use NetworkX + Matplotlib to:
+   - Draw the campus graph (place nodes by coordinates if available, otherwise use spring layout).
+   - Highlight the computed path.
+   - Save the result as `path.png`.
+
+5. In `tests.py`, run 3 example queries:
+   - Entry Gate → Faculty Block
+   - Hostel → Food Court 2
+   - Cricket Ground → Acad 1
+   Generate a comparison table (CSV) showing path length and nodes explored for each algorithm.
+
+6. Add a `requirements.txt` with:
+   - fastkml
+   - shapely
+   - networkx
+   - matplotlib
+   - pandas
+   - geopy
+
+7. Organize the code cleanly, comment thoroughly, and make sure it works both with real KML input (accurate distances) and with the fallback hardcoded 16-node graph.
